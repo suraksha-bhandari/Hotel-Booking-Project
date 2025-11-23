@@ -1,0 +1,9 @@
+/* Global font for entire website */
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Special heading font */
+.h-font {
+    font-family: 'Merienda', cursive;
+}
